@@ -128,7 +128,7 @@ const coords = extractCoordinates(page.records[0]);`}
             <section>
                 <h3 className="font-bold text-sm mb-2">Desteklenen Veri Servisleri</h3>
                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 font-mono text-[11px]">
-                    {['İSPARK Otoparkları', 'İBB WiFi', 'Sağlık Kurumları', 'İtfaiye İstasyonları', 'Semt Pazarları', 'Park & Yeşil Alanlar', 'Kütüphaneler', 'Kültür & Müze', 'Atık Tesisleri'].map((item) => (
+                    {['İSPARK Otoparkları', 'İBB WiFi', 'Sağlık Kurumları', 'İtfaiye İstasyonları', 'Semt Pazarları', 'Halk Ekmek', 'İSMEK Merkezleri', 'Kültür Varlıkları', 'Atık Tesisleri'].map((item) => (
                         <div
                             key={item}
                             className="flex items-center gap-1.5 rounded-control border border-line bg-surface-2 p-2 text-fg-muted"

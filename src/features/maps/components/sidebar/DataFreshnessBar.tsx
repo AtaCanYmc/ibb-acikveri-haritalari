@@ -107,7 +107,7 @@ export const DataFreshnessBar = memo(({
                     className="shrink-0 font-mono font-semibold"
                     title="İstanbul Büyükşehir Belediyesi Açık Veri Portalı (data.ibb.gov.tr)"
                 >
-                    CC BY 4.0
+                    İBB Açık Veri Lisansı
                 </Badge>
             </div>
         </div>

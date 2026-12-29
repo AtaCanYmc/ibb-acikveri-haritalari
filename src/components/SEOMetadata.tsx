@@ -12,7 +12,7 @@ interface SEOMetadataProps {
 }
 
 const DEFAULT_ORIGIN = 'https://atacanymc.com.tr/ibb-acikveri-haritalari';
-const DEFAULT_IMAGE = `${DEFAULT_ORIGIN}/logo.svg`;
+const DEFAULT_IMAGE = `${DEFAULT_ORIGIN}/images/social/og-image.png`;
 
 export const SEOMetadata = ({
     title,
@@ -32,11 +32,6 @@ export const SEOMetadata = ({
             name: 'İstanbul Açık Veri Harita Atlası',
             description: 'İstanbul Büyükşehir Belediyesi açık verilerini interaktif haritalar üzerinde keşfedin.',
             inLanguage: 'tr-TR',
-            potentialAction: {
-                '@type': 'SearchAction',
-                target: `${DEFAULT_ORIGIN}/?q={search_term_string}`,
-                'query-input': 'required name=search_term_string',
-            },
         },
         {
             '@type': 'WebApplication',
@@ -53,11 +48,12 @@ export const SEOMetadata = ({
                 price: '0',
                 priceCurrency: 'TRY',
             },
-            provider: {
-                '@type': 'GovernmentOrganization',
-                name: 'İstanbul Büyükşehir Belediyesi Açık Veri Portalı',
-                url: 'https://data.ibb.gov.tr',
+            author: {
+                '@type': 'Person',
+                name: 'Ata Can Yaymacı',
+                url: 'https://github.com/AtaCanYmc',
             },
+            isBasedOn: 'https://data.ibb.gov.tr',
         },
     ];
 
@@ -108,8 +104,8 @@ export const SEOMetadata = ({
             <meta property="og:description" content={description} />
             <meta property="og:image" content={image} />
             <meta property="og:image:alt" content={title} />
-            <meta property="og:image:width" content="512" />
-            <meta property="og:image:height" content="512" />
+            <meta property="og:image:width" content="1200" />
+            <meta property="og:image:height" content="630" />
 
             {/* Twitter */}
             <meta name="twitter:card" content="summary_large_image" />

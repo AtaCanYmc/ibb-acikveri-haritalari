@@ -127,7 +127,7 @@ const Footer = ({isDarkMode = false}: FooterProps) => {
                         )}>
                             <span>{currentYear}</span>
                             <span>•</span>
-                            <span>İzmir</span>
+                            <span>İstanbul</span>
                             <Heart size={10} className="text-izmir-500 fill-izmir-500"/>
                         </div>
                     </div>
