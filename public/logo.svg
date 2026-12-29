@@ -41,7 +41,12 @@
     <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#fef08a" />
       <stop offset="45%" stop-color="#facc15" />
-      <stop offset="100%" stop-color="#ca8a04" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+
+    <linearGradient id="bridgePylonGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0c4a6e" />
     </linearGradient>
 
     <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -58,6 +63,10 @@
     <filter id="pinGlow" x="-30%" y="-30%" width="160%" height="160%">
       <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0284c7" flood-opacity="0.5" />
     </filter>
+
+    <clipPath id="dialClip">
+      <circle cx="256" cy="204" r="74" />
+    </clipPath>
   </defs>
 
   <!-- Main Squircle Outer Body -->
@@ -87,7 +96,7 @@
     <path d="M150 316 L216 340 L256 378 L360 326" fill="none" stroke="url(#pulseGrad)" stroke-width="2" />
   </g>
 
-  <!-- Central Map Pin with Istanbul Galata Tower & Bosphorus Bridge -->
+  <!-- Central Map Pin with Bosphorus Suspension Bridge -->
   <g filter="url(#pinGlow)">
     <path d="M256,92 C192,92 144,142 144,208 C144,286 242,374 256,386 C270,374 368,286 368,208 C368,142 320,92 256,92 Z"
           fill="url(#pinBodyGrad)" stroke="url(#borderGrad)" stroke-width="2" />
@@ -95,39 +104,59 @@
     <circle cx="256" cy="204" r="76" fill="url(#pinCoreGrad)" />
     <circle cx="256" cy="204" r="76" fill="none" stroke="#bae6fd" stroke-width="2" />
 
-    <!-- Subtle Bosphorus Bridge Silhouette in Background -->
-    <g opacity="0.35" stroke="#0369a1" stroke-linecap="round" fill="none">
-      <line x1="194" y1="242" x2="318" y2="242" stroke-width="2.5" />
-      <line x1="212" y1="208" x2="212" y2="242" stroke-width="3" />
-      <line x1="300" y1="208" x2="300" y2="242" stroke-width="3" />
-      <path d="M194,238 Q203,228 212,210 Q256,244 300,210 Q309,228 318,238" stroke-width="2" />
-    </g>
+    <!-- Bosphorus Bridge (Boğaziçi Köprüsü) inside dial -->
+    <g clip-path="url(#dialClip)">
+      <!-- Golden sunset glow behind bridge -->
+      <circle cx="256" cy="186" r="34" fill="#fef08a" opacity="0.45" />
 
-    <!-- Galata Tower Silhouette -->
-    <g>
-      <!-- Finial Spire -->
-      <line x1="256" y1="138" x2="256" y2="148" stroke="#ca8a04" stroke-width="2.5" stroke-linecap="round" />
-      <circle cx="256" cy="138" r="3" fill="url(#goldGrad)" />
-      <!-- Conical Roof -->
-      <polygon points="256,146 239,174 273,174" fill="url(#goldGrad)" />
-      <!-- Observation Balcony -->
-      <rect x="235" y="174" width="42" height="6" rx="2" fill="#075985" />
-      <!-- Upper Arched Gallery -->
-      <rect x="239" y="180" width="34" height="16" fill="#0369a1" />
-      <rect x="244" y="184" width="5" height="9" rx="2.5" fill="#e0f2fe" />
-      <rect x="253.5" y="184" width="5" height="9" rx="2.5" fill="#e0f2fe" />
-      <rect x="263" y="184" width="5" height="9" rx="2.5" fill="#e0f2fe" />
-      <!-- Mid Ring -->
-      <rect x="236" y="196" width="40" height="4" rx="1.5" fill="#0c4a6e" />
-      <!-- Cylindrical Stone Shaft -->
-      <path d="M238,200 L274,200 L277,254 L235,254 Z" fill="#0284c7" />
-      <!-- Narrow Tower Windows -->
-      <rect x="246" y="210" width="4.5" height="10" rx="2" fill="#041b2d" />
-      <rect x="261.5" y="210" width="4.5" height="10" rx="2" fill="#041b2d" />
-      <rect x="253.5" y="226" width="5" height="11" rx="2.5" fill="#041b2d" />
-      <!-- Bosphorus Waves at Base -->
-      <path d="M204,256 Q220,248 236,256 T268,256 T300,256" fill="none" stroke="#0284c7" stroke-width="3.5" stroke-linecap="round" />
-      <path d="M216,264 Q232,258 248,264 T280,264 T296,264" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" />
+      <!-- Vertical Suspender Cables -->
+      <g stroke="#0369a1" stroke-width="2" opacity="0.65">
+        <!-- Left span -->
+        <line x1="194" y1="214" x2="194" y2="228" />
+        <line x1="204" y1="198" x2="204" y2="228" />
+        <!-- Main center span -->
+        <line x1="228" y1="192" x2="228" y2="228" />
+        <line x1="242" y1="207" x2="242" y2="228" />
+        <line x1="256" y1="212" x2="256" y2="228" />
+        <line x1="270" y1="207" x2="270" y2="228" />
+        <line x1="284" y1="192" x2="284" y2="228" />
+        <!-- Right span -->
+        <line x1="308" y1="198" x2="308" y2="228" />
+        <line x1="318" y1="214" x2="318" y2="228" />
+      </g>
+
+      <!-- Main Catenary Suspension Cables (Gold) -->
+      <path d="M178,228 Q198,214 214,166 Q256,258 298,166 Q314,214 334,228"
+            fill="none" stroke="url(#goldGrad)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+
+      <!-- Left Bridge Pylon (H-Tower) -->
+      <g fill="url(#bridgePylonGrad)">
+        <rect x="208" y="162" width="6" height="82" rx="2" />
+        <rect x="217" y="162" width="6" height="82" rx="2" />
+        <rect x="208" y="172" width="15" height="5" rx="1.5" />
+        <rect x="208" y="194" width="15" height="5" rx="1.5" />
+        <rect x="208" y="214" width="15" height="4" rx="1" />
+        <rect x="204" y="238" width="23" height="8" rx="2" />
+      </g>
+
+      <!-- Right Bridge Pylon (H-Tower) -->
+      <g fill="url(#bridgePylonGrad)">
+        <rect x="289" y="162" width="6" height="82" rx="2" />
+        <rect x="298" y="162" width="6" height="82" rx="2" />
+        <rect x="289" y="172" width="15" height="5" rx="1.5" />
+        <rect x="289" y="194" width="15" height="5" rx="1.5" />
+        <rect x="289" y="214" width="15" height="4" rx="1" />
+        <rect x="285" y="238" width="23" height="8" rx="2" />
+      </g>
+
+      <!-- Bridge Roadway Deck -->
+      <rect x="176" y="226" width="160" height="7" rx="3" fill="#075985" />
+      <line x1="180" y1="229.5" x2="332" y2="229.5" stroke="#bae6fd" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.85" />
+
+      <!-- Bosphorus Sea & Waves -->
+      <path d="M176,252 Q196,244 216,252 T256,252 T296,252 T336,252 L336,282 L176,282 Z" fill="#0284c7" opacity="0.22" />
+      <path d="M182,252 Q200,244 218,252 T256,252 T294,252 T330,252" fill="none" stroke="#0284c7" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M196,264 Q214,258 232,264 T268,264 T304,264 T324,264" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" />
     </g>
   </g>
 
