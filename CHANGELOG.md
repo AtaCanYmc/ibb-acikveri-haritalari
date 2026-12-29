@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.4.0](https://github.com/AtaCanYmc/ibb-acikveri-haritalari/compare/izbb-acikveri-haritalari-v1.3.0...izbb-acikveri-haritalari-v1.4.0) (2026-12-29)
+
+
+### Features
+
+* initialize Istanbul open data maps with 23 IBB CKAN layers ([140e4e1](https://github.com/AtaCanYmc/ibb-acikveri-haritalari/commit/140e4e159fe30548a1e4a3ed93d33fe9f589e67d))
+
+
+### Documentation
+
+* upgrade README, README.en, and architecture docs for Istanbul ([78458dc](https://github.com/AtaCanYmc/ibb-acikveri-haritalari/commit/78458dc4a211deb15e3bc285007683f7cb09dbff))
+
 ## [1.3.0](https://github.com/AtaCanYmc/izbb-acikveri-haritalari/compare/izbb-acikveri-haritalari-v1.2.0...izbb-acikveri-haritalari-v1.3.0) (2026-12-17)
 
 
