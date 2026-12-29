@@ -1,4 +1,4 @@
-import {extractCoordinates, toGeoJSON} from "istanbul-open-data-js";
+import {extractCoordinates, normalizeCoordinate, toGeoJSON} from "istanbul-open-data-js";
 import type {MapPoint, MapPointAction} from "../types/mapData.ts";
 import {createGoogleMapsUrl, createPhoneUrl} from "../utils/mapLinks.ts";
 import {
@@ -185,6 +185,16 @@ const parseCoordinateString = (raw: unknown): { latitude: number; longitude: num
 };
 
 /**
+ * The health institution and student dormitory datasets name their columns
+ * "Latitude" / "Longitude", which extractCoordinates (0.4.0) does not look up.
+ */
+const extractTitleCaseCoordinates = (record: Record<string, unknown>): [number, number] | null => {
+    const longitude = normalizeCoordinate(record.Longitude);
+    const latitude = normalizeCoordinate(record.Latitude);
+    return longitude !== null && latitude !== null ? [longitude, latitude] : null;
+};
+
+/**
  * Extracts validated Leaflet { latitude, longitude } coordinates from an Istanbul
  * CKAN Datastore record (supports standard numeric/string lat/lng fields via
  * istanbul-open-data-js, WKT POINT strings, and "lat, lng" coordinate strings).
@@ -197,7 +207,8 @@ export const extractLeafletLatLng = (
         return null;
     }
 
-    const pos = extractCoordinates(item as Record<string, unknown>);
+    const record = item as Record<string, unknown>;
+    const pos = extractCoordinates(record) ?? extractTitleCaseCoordinates(record);
     if (pos) {
         const latLng = geoJsonPositionToLatLng(pos);
         if (latLng && isInIstanbulBounds(latLng.latitude, latLng.longitude)) {
@@ -209,7 +220,6 @@ export const extractLeafletLatLng = (
         }
     }
 
-    const record = item as Record<string, unknown>;
     for (const key of extraCoordKeys) {
         const parsed = parseCoordinateString(record[key]);
         if (parsed) {

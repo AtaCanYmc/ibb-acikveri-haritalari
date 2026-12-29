@@ -10,8 +10,7 @@ import {
 interface DatastoreLoaderConfig {
     resourceId: string;
     limit?: number;
-    q?: string;
-    filters?: Record<string, string | number | boolean>;
+    filters?: Record<string, string | number | boolean | string[]>;
     mapping: DatastoreFieldMapping;
 }
 
@@ -19,7 +18,6 @@ const loadDatastoreLayer = async (config: DatastoreLoaderConfig): Promise<MapPoi
     return executeWithResilience(`ckan:${config.mapping.prefix}`, async () => {
         const page = await istanbulOpenDataClient.ckan.searchDatastore(config.resourceId, {
             limit: config.limit ?? 2000,
-            ...(config.q ? {q: config.q} : {}),
             ...(config.filters ? {filters: config.filters} : {}),
         });
         return adaptDatastorePayload(page, config.mapping);
@@ -180,11 +178,21 @@ const saglikMapping = (prefix: string, fallbackTitle: string): DatastoreFieldMap
     },
 });
 
+/** Exact categories: a full-text "Hastane" query misses "Hastanesi" and matches street names. */
+const HOSPITAL_CATEGORIES = [
+    'Özel Hastane',
+    'Devlet Hastanesi',
+    'Şehir Hastanesi',
+    'Eğitim Araştırma Hastanesi',
+    'Üniversite Hastanesi',
+    'Kadın Doğum ve Çocuk Hastanesi',
+];
+
 export const loadHospitals = () =>
     loadDatastoreLayer({
         resourceId: IBB_RESOURCES.SAGLIK_KURUMLARI,
         limit: 1000,
-        q: 'Hastane',
+        filters: {'Alt Kategori': HOSPITAL_CATEGORIES},
         mapping: saglikMapping('hastane', 'Hastane'),
     });
 

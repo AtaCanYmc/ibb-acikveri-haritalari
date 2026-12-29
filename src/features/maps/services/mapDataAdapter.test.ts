@@ -23,6 +23,20 @@ describe('mapDataAdapter (istanbul-open-data-js)', () => {
         expect(extractLeafletLatLng({latitude: 0, longitude: 0})).toBeNull();
     });
 
+    it('reads the title-case Latitude/Longitude columns of the health and dormitory datasets', () => {
+        expect(extractLeafletLatLng({Latitude: 41.139505, Longitude: 29.086857})).toEqual({
+            latitude: 41.139505,
+            longitude: 29.086857,
+        });
+        // The dormitory dataset ships padded strings.
+        expect(extractLeafletLatLng({Latitude: '40.9950413', Longitude: ' 28.7133814'})).toEqual({
+            latitude: 40.9950413,
+            longitude: 28.7133814,
+        });
+        expect(extractLeafletLatLng({Latitude: 0, Longitude: 0})).toBeNull();
+        expect(extractLeafletLatLng({Latitude: 41.1, Longitude: null})).toBeNull();
+    });
+
     it('adapts CKAN datastore records, drops invalid coords, and deduplicates', () => {
         const points = adaptDatastorePayload(
             {
