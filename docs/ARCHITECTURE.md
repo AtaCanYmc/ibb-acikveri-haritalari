@@ -1,6 +1,6 @@
 # Architecture
 
-İstanbul Açık Veri Haritaları is a static, client-only React application. There is no backend of its own: the browser queries the İstanbul Metropolitan Municipality CKAN v3 Datastore (`data.ibb.gov.tr`) through the [`istanbul-open-data-js`](https://www.npmjs.com/package/istanbul-open-data-js) SDK (using browser-safe JSONP), validates and normalises the response, caches it locally, and renders it on a Leaflet or MapLibre GL map. The production build is deployed to GitHub Pages.
+İstanbul Açık Veri Haritaları is a static, client-only React application. There is no backend of its own: the browser queries the İstanbul Metropolitan Municipality CKAN v3 Datastore (`data.ibb.gov.tr`) through the [`istanbul-open-data-js`](https://www.npmjs.com/package/istanbul-open-data-js) SDK 0.4 (over JSONP, because the portal does not serve this app with CORS headers), validates and normalises the response, caches it locally, and renders it on a Leaflet or MapLibre GL map. The production build is deployed to GitHub Pages.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/system-architecture-dark.svg" />
@@ -84,6 +84,8 @@ Switching to another map drops the camera parameters, because a camera belongs t
 ## Build and deploy
 
 - `vite.config.ts` counts the layers in `mapRegistry.ts` at build time and injects the number into `index.html` and the PWA manifest, so SEO copy never drifts from the registry.
+- `vite.config.ts` also replaces the SDK's `dist/version.js`. That file reads `package.json` with `node:fs`, which browsers do not have, so the installed version is inlined at build time.
+- `scripts/generate-city-dots.mjs` (`npm run generate:city-dots`) queries eight datasets and writes the home page dot map to `public/images/city/`. The SVG files are committed, so builds and CI do not depend on the portal.
 - `.github/workflows/quality.yml` runs lint, type check, `npm audit`, Vitest with coverage, the production build, Playwright E2E and Lighthouse on every push and pull request.
 - `.github/workflows/deploy.yml` builds `main` and publishes `dist/` to GitHub Pages at `https://atacanymc.com.tr/ibb-acikveri-haritalari/`.
 - `.github/workflows/release-please.yml` turns Conventional Commits into version bumps, `CHANGELOG.md` entries and GitHub releases.
@@ -91,6 +93,7 @@ Switching to another map drops the camera parameters, because a camera belongs t
 ## Directory map
 
 ```text
+scripts/generate-city-dots.mjs  # Home page dot map generator
 src/
 ├── App.tsx                     # Theme, home page vs. map page
 ├── components/

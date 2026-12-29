@@ -1,4 +1,4 @@
-# Design System ("Körfez")
+# Design System
 
 This is the UI foundation for **İstanbul Açık Veri Haritaları**: a quiet, map-first workspace. Surfaces are neutral, a single Bosphorus-blue accent handles interaction, and colour is kept for data. Category hues appear only on markers, legends and category tags.
 
@@ -65,6 +65,14 @@ Leaflet panes render inside a `z-0` map wrapper, so they always stay below this 
 **Panel views.** Tools that work alongside the map open inside the side panel, not in a dialog: `PanelView` in [`OpenDataSidebar.tsx`](../src/features/maps/components/OpenDataSidebar.tsx) switches the area under the panel header between the list, district comparison and the route planner ([`components/analysis/`](../src/features/maps/components/analysis/)). [`PanelToolView`](../src/features/maps/components/analysis/PanelToolView.tsx) gives each tool a heading (focused on open) and a "Listeye dön" button. The page owns the view so the rail can open it, and opening a tool also opens a closed panel. Use a dialog only for tasks that do not need the map.
 
 Every modal (download, CKAN catalogue, API docs, platform hub, dataset information, map switcher) is built on `Dialog`. Do not add a hand-rolled overlay: focus trap, Escape, focus return and scroll lock come from `Dialog`. Tabs inside a dialog use `role="tablist"` with arrow, Home and End keys, as in `PlatformHubModal`.
+
+## Home page
+
+[`HomePage.tsx`](../src/features/maps/components/HomePage.tsx) is an index of layers, not a set of cards.
+
+- **Hero map.** [`CityDotMap.tsx`](../src/features/maps/components/CityDotMap.tsx) uses the generated SVGs as CSS masks, so the dots take `--accent` and `--select` from the active theme. Hovering or focusing one of the four hero layers lights its points. To add a hero layer, add its dataset to `HIGHLIGHTED` in `scripts/generate-city-dots.mjs`, run the script, then add the id to `HERO_LAYERS`.
+- **Layer list.** Rows are real links (`?map=<id>`), so they open in a new tab with a modifier key. A plain click stays in the app.
+- **Copy.** State what the data is. Do not present the app as an official İBB service, and do not show a status indicator that nothing measures.
 
 ## Map workspace
 

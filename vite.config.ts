@@ -12,6 +12,10 @@ const readTotalMapCount = (): number => {
 
 const TOTAL_MAP_COUNT = readTotalMapCount()
 
+const SDK_VERSION: string = JSON.parse(
+    fs.readFileSync(path.resolve(__dirname, 'node_modules/istanbul-open-data-js/package.json'), 'utf8'),
+).version
+
 // https://vite.dev/config/
 export default defineConfig({
     plugins: [
@@ -23,13 +27,13 @@ export default defineConfig({
             },
         },
         {
-            // istanbul-open-data-js@0.2.0 reads package.json with node:fs in dist/version.js;
-            // replace it with a browser-safe constant until upstream embeds PACKAGE_VERSION.
+            // istanbul-open-data-js reads its package.json with node:fs in dist/version.js (still true
+            // in 0.4.0). Browsers have no node:fs, so inline the installed version at build time.
             name: 'shim-istanbul-sdk-version',
             enforce: 'pre',
             load(id) {
                 if (id.endsWith('istanbul-open-data-js/dist/version.js')) {
-                    return 'export const PACKAGE_VERSION = "0.2.0";\n'
+                    return `export const PACKAGE_VERSION = ${JSON.stringify(SDK_VERSION)};\n`
                 }
                 return null
             },

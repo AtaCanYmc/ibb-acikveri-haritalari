@@ -24,7 +24,7 @@
 }
 
 /* -------------------------------------------------------------------------
- * Design tokens ("Körfez").
+ * Design tokens.
  * Raw values live in :root / .dark / .high-contrast; Tailwind utilities
  * (bg-surface, text-fg, border-line, shadow-e2, rounded-card, ...) read them
  * through @theme inline so one class works in every theme.

@@ -15,7 +15,7 @@ export const CATEGORY_CONFIGS: Record<string, CategoryConfig> = {
     'Sağlık': {
         name: 'Sağlık',
         iconUrl: resolveAssetUrl('images/categories/saglik.svg'),
-        description: 'Eczaneler, hastaneler, aile sağlığı ve veteriner merkezleri',
+        description: 'Hastaneler, aile sağlığı, diş ve veteriner merkezleri',
         badgeClass: 'bg-emerald-50 text-emerald-700 border-emerald-200 dark:bg-emerald-950/60 dark:text-emerald-400 dark:border-emerald-800',
         borderHoverClass: 'hover:border-emerald-400 dark:hover:border-emerald-600',
         headerGradient: 'from-emerald-500/15 via-teal-500/10 to-transparent dark:from-emerald-900/30 dark:via-teal-900/20 dark:to-transparent',
@@ -25,7 +25,7 @@ export const CATEGORY_CONFIGS: Record<string, CategoryConfig> = {
     'Ulaşım': {
         name: 'Ulaşım',
         iconUrl: resolveAssetUrl('images/categories/ulasim.svg'),
-        description: 'Otopark dolulukları, vapur iskeleleri, tren garları ve taksi durakları',
+        description: 'Otoparklar, İstanbulkart dolum ve akaryakıt noktaları',
         badgeClass: 'bg-sky-50 text-sky-700 border-sky-200 dark:bg-sky-950/60 dark:text-sky-400 dark:border-sky-800',
         borderHoverClass: 'hover:border-sky-400 dark:hover:border-sky-600',
         headerGradient: 'from-sky-500/15 via-blue-500/10 to-transparent dark:from-sky-900/30 dark:via-blue-900/20 dark:to-transparent',
@@ -35,7 +35,7 @@ export const CATEGORY_CONFIGS: Record<string, CategoryConfig> = {
     'Afet': {
         name: 'Afet',
         iconUrl: resolveAssetUrl('images/categories/afet.svg'),
-        description: 'Acil durum ve deprem toplanma alanları',
+        description: 'İtfaiye istasyonları ve cankurtaran noktaları',
         badgeClass: 'bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/60 dark:text-amber-300 dark:border-amber-800',
         borderHoverClass: 'hover:border-amber-400 dark:hover:border-amber-600',
         headerGradient: 'from-amber-500/15 via-orange-500/10 to-transparent dark:from-amber-900/30 dark:via-orange-900/20 dark:to-transparent',
@@ -45,7 +45,7 @@ export const CATEGORY_CONFIGS: Record<string, CategoryConfig> = {
     'Dijital Hizmetler': {
         name: 'Dijital Hizmetler',
         iconUrl: resolveAssetUrl('images/categories/dijital.svg'),
-        description: 'Ücretsiz WiZmirNET kablosuz internet bağlantı noktaları',
+        description: 'Ücretsiz İBB WiFi ve teknoloji merkezleri',
         badgeClass: 'bg-cyan-50 text-cyan-700 border-cyan-200 dark:bg-cyan-950/60 dark:text-cyan-400 dark:border-cyan-800',
         borderHoverClass: 'hover:border-cyan-400 dark:hover:border-cyan-600',
         headerGradient: 'from-cyan-500/15 via-teal-500/10 to-transparent dark:from-cyan-900/30 dark:via-teal-900/20 dark:to-transparent',
@@ -55,7 +55,7 @@ export const CATEGORY_CONFIGS: Record<string, CategoryConfig> = {
     'Eğitim': {
         name: 'Eğitim',
         iconUrl: resolveAssetUrl('images/categories/egitim.svg'),
-        description: 'Üniversiteler, liseler ve anaokulları',
+        description: 'İSMEK merkezleri ve İBB öğrenci yurtları',
         badgeClass: 'bg-indigo-50 text-indigo-700 border-indigo-200 dark:bg-indigo-950/60 dark:text-indigo-400 dark:border-indigo-800',
         borderHoverClass: 'hover:border-indigo-400 dark:hover:border-indigo-600',
         headerGradient: 'from-indigo-500/15 via-purple-500/10 to-transparent dark:from-indigo-900/30 dark:via-purple-900/20 dark:to-transparent',
@@ -65,7 +65,7 @@ export const CATEGORY_CONFIGS: Record<string, CategoryConfig> = {
     'Kültür': {
         name: 'Kültür',
         iconUrl: resolveAssetUrl('images/categories/kultur.svg'),
-        description: 'Müzeler, kütüphaneler, tiyatro, sinema, opera ve salonlar',
+        description: 'İBB Şehir Tiyatroları sahneleri',
         badgeClass: 'bg-violet-50 text-violet-700 border-violet-200 dark:bg-violet-950/60 dark:text-violet-400 dark:border-violet-800',
         borderHoverClass: 'hover:border-violet-400 dark:hover:border-violet-600',
         headerGradient: 'from-violet-500/15 via-purple-500/10 to-transparent dark:from-violet-900/30 dark:via-purple-900/20 dark:to-transparent',
@@ -85,7 +85,7 @@ export const CATEGORY_CONFIGS: Record<string, CategoryConfig> = {
     'Tarih': {
         name: 'Tarih',
         iconUrl: resolveAssetUrl('images/categories/tarih.svg'),
-        description: 'Antik kentler, anıtlar, köşkler, tarihi hanlar ve su yapıları',
+        description: 'Tescilli anıtlar, yapılar ve kültür varlıkları',
         badgeClass: 'bg-stone-100 text-stone-800 border-stone-200 dark:bg-stone-900 dark:text-stone-300 dark:border-stone-700',
         borderHoverClass: 'hover:border-stone-400 dark:hover:border-stone-600',
         headerGradient: 'from-stone-500/15 via-amber-700/10 to-transparent dark:from-stone-900/30 dark:via-amber-950/20 dark:to-transparent',
@@ -95,7 +95,7 @@ export const CATEGORY_CONFIGS: Record<string, CategoryConfig> = {
     'Yaşam': {
         name: 'Yaşam',
         iconUrl: resolveAssetUrl('images/categories/yasam.svg'),
-        description: 'Semt pazarları ve günlük kentsel yaşam merkezleri',
+        description: 'Halk Ekmek büfeleri ve semt pazarları',
         badgeClass: 'bg-blue-50 text-blue-700 border-blue-200 dark:bg-blue-950/60 dark:text-blue-400 dark:border-blue-800',
         borderHoverClass: 'hover:border-blue-400 dark:hover:border-blue-600',
         headerGradient: 'from-blue-500/15 via-indigo-500/10 to-transparent dark:from-blue-900/30 dark:via-indigo-900/20 dark:to-transparent',
@@ -115,7 +115,7 @@ export const CATEGORY_CONFIGS: Record<string, CategoryConfig> = {
     'Belediye': {
         name: 'Belediye',
         iconUrl: resolveAssetUrl('images/categories/yonetim.svg'),
-        description: 'İzmir Büyükşehir Belediyesi doğrudan hizmet binaları ve merkezleri',
+        description: 'İBB hizmet binaları, çözüm merkezleri ve atık tesisleri',
         badgeClass: 'bg-sky-50 text-sky-800 border-sky-300 dark:bg-sky-950/60 dark:text-sky-300 dark:border-sky-800',
         borderHoverClass: 'hover:border-sky-400 dark:hover:border-sky-600',
         headerGradient: 'from-sky-600/15 via-blue-600/10 to-transparent dark:from-sky-900/30 dark:via-blue-900/20 dark:to-transparent',

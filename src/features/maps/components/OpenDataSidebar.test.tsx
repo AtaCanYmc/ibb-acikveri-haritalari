@@ -52,7 +52,7 @@ describe('OpenDataSidebar (interactive component & accessibility)', () => {
         cleanup();
     });
 
-    it('renders live count status region, freshness badge, CC BY 4.0 attribution, and district filter', () => {
+    it('renders live count status region, freshness badge, İBB Açık Veri Lisansı attribution, and district filter', () => {
         const onUpdateFilters = vi.fn();
         render(
             <OpenDataSidebar
@@ -85,7 +85,7 @@ describe('OpenDataSidebar (interactive component & accessibility)', () => {
         expect(statusRegion.getAttribute('aria-live')).toBe('polite');
         expect(statusRegion.textContent).toContain('2 / 5 lokasyon');
         expect(screen.getByText('Canlı Veri')).toBeTruthy();
-        expect(screen.getByText('CC BY 4.0')).toBeTruthy();
+        expect(screen.getByText('İBB Açık Veri Lisansı')).toBeTruthy();
 
         // Open filter panel and select district
         fireEvent.click(screen.getByRole('button', {name: /Filtreler/i}));

@@ -121,7 +121,7 @@ const MapSwitcherContent = ({onClose, onSelectMap, activeMapId}: Omit<MapSwitche
                     aria-autocomplete="list"
                     aria-activedescendant={safeActiveIndex >= 0 ? optionId(safeActiveIndex) : undefined}
                     aria-label="Harita ara"
-                    placeholder="Harita veya kategori ara: eczane, otopark, plaj…"
+                    placeholder="Harita veya kategori ara: otopark, hastane, plaj…"
                     autoComplete="off"
                     spellCheck={false}
                     value={query}

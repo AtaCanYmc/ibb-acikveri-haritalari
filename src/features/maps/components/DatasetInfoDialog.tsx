@@ -123,7 +123,7 @@ const DatasetInfoContent = ({
                             </span>
                         </Row>
                         <Row label="Yayıncı">{mapDefinition.sourceLabel}</Row>
-                        <Row label="Lisans">CC BY 4.0</Row>
+                        <Row label="Lisans">İBB Açık Veri Lisansı</Row>
                     </dl>
                     <a
                         href={sanitizeUrl(mapDefinition.sourceUrl)}

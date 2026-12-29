@@ -49,7 +49,7 @@ describe('DatasetInfoDialog', () => {
         render(<DatasetInfoDialog open {...base}/>);
         const dialog = screen.getByRole('dialog', {name: 'Veri seti bilgisi'});
         expect(within(dialog).getByText(map.sourceLabel)).toBeTruthy();
-        expect(within(dialog).getByText('CC BY 4.0')).toBeTruthy();
+        expect(within(dialog).getByText('İBB Açık Veri Lisansı')).toBeTruthy();
         expect(within(dialog).getByText('120')).toBeTruthy();
         expect(within(dialog).getByText('15')).toBeTruthy();
         expect(within(dialog).getByText('Canlı veri')).toBeTruthy();
