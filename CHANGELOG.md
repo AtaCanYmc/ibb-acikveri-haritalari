@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.2.0](https://github.com/AtaCanYmc/ibb-acikveri-haritalari/compare/ibb-acikveri-haritalari-v0.1.0...ibb-acikveri-haritalari-v0.2.0) (2026-12-29)
+
+
+### Features
+
+* **brand:** replace tower with Bosphorus Bridge in logo and favicons ([b60ea0b](https://github.com/AtaCanYmc/ibb-acikveri-haritalari/commit/b60ea0be0af03b4f5b25b14c5c578ef9f2b5ea00))
+* initialize Istanbul open data maps with 23 IBB CKAN layers ([140e4e1](https://github.com/AtaCanYmc/ibb-acikveri-haritalari/commit/140e4e159fe30548a1e4a3ed93d33fe9f589e67d))
+* **seo:** upgrade Istanbul logo, favicons, sitemap, llms.txt, and humans.txt ([eb8480b](https://github.com/AtaCanYmc/ibb-acikveri-haritalari/commit/eb8480b6bedbd5e4197c3063ed3b5bb518ad38ac))
+
+
+### Bug Fixes
+
+* configure Vite base path for GitHub Pages subpath deployment ([aeef192](https://github.com/AtaCanYmc/ibb-acikveri-haritalari/commit/aeef192e72ddd6477c3a04fae01f6c3b73a358e7))
+
+
+### Documentation
+
+* clean up remaining Izmir references across docs, diagrams, and roadmap ([52f2b84](https://github.com/AtaCanYmc/ibb-acikveri-haritalari/commit/52f2b84a1e9e052a999a78f691b2a1f0beb86647))
+* upgrade README, README.en, and architecture docs for Istanbul ([78458dc](https://github.com/AtaCanYmc/ibb-acikveri-haritalari/commit/78458dc4a211deb15e3bc285007683f7cb09dbff))
+
 ## 0.1.0 (2026-12-29)
 
 ### Features
