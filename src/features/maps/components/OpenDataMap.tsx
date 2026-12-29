@@ -77,6 +77,12 @@ const MapResizer = memo(({selectedPoint, preset}: { selectedPoint: MapPoint | nu
         return () => window.clearTimeout(timerId);
     }, [map]);
 
+    useEffect(() => () => {
+        // Leaflet's remove() leaves the end-of-zoom timeout running, and it then reads the removed
+        // map pane. Clearing the flag makes that callback return early.
+        (map as L.Map & {_animatingZoom?: boolean})._animatingZoom = false;
+    }, [map]);
+
     useEffect(() => {
         if (!selectedPoint) {
             return;
