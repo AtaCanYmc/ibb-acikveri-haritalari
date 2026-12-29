@@ -193,7 +193,7 @@ limitations under the License.
 
 ## Veri Kaynağı ve Atıf (Data Source & Attribution)
 
-Bu proje içerisinde kullanılan açık veriler **İzmir Büyükşehir Belediyesi Açık Veri Portalı** üzerinden sağlanmaktadır. Verilerin kullanımı, ilgili portalın sunduğu açık veri kullanım koşullarına ve CC BY 4.0 (Creative Commons Atıf 4.0 Uluslararası) lisansına tabidir.
+Bu projede kullanılan açık veriler **İstanbul Büyükşehir Belediyesi Açık Veri Portalı** üzerinden alınır ve portalın [İstanbul Büyükşehir Belediyesi Açık Veri Lisansı](https://data.ibb.gov.tr/license) koşullarına tabidir. Yukarıdaki Apache 2.0 lisansı yalnızca kaynak kodu kapsar.
 
-* **Veri Sağlayıcı:** İzmir Büyükşehir Belediyesi
-* **Kaynak:** [İzmir Açık Veri Portalı](https://acikveri.izmir.bel.tr/)
+* **Veri Sağlayıcı:** İstanbul Büyükşehir Belediyesi
+* **Kaynak:** [İBB Açık Veri Portalı](https://data.ibb.gov.tr)

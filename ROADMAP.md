@@ -4,9 +4,9 @@
 
 ## Kısa Vadeli
 
-- **Canlı ekran görüntüleri:** Canlı uygulamadan (`atacanymc.com.tr/ibb-acikveri-haritalari/`) açık/koyu ve mobil ekran görüntülerini `docs/images/screenshots/` altına eklemek.
-- **39 ilçe nüfus verisi:** İlçe karşılaştırma aracına TÜİK İstanbul 39 ilçe nüfus tablosunu ekleyerek 100.000 kişi başına yoğunluk hesabını genişletmek.
-- **`istanbul-open-data-js` tarayıcı güncellemesi:** `dist/version.js` içindeki `node:fs` bağımlılığı upstream'de kaldırıldığında `vite.config.ts` içindeki geçici shim eklentisini kaldırmak.
+- **39 ilçe nüfus verisi:** `districtComparison.ts` hâlâ İzmir ilçe nüfuslarını içeriyor, bu yüzden İstanbul ilçelerinde 100.000 kişi başına oran hesaplanamıyor. Tablo TÜİK İstanbul verisiyle değiştirilecek.
+- **`Latitude` / `Longitude` desteğini SDK'ya taşımak:** Sağlık ve yurt veri setlerinin sütun adları `mapDataAdapter.ts` içinde ayrıca okunuyor. `extractCoordinates` bu adları desteklediğinde yedek kod kaldırılacak.
+- **`istanbul-open-data-js` tarayıcı güncellemesi:** `dist/version.js` içindeki `node:fs` bağımlılığı 0.4.0 sürümünde de duruyor. Upstream'de kaldırıldığında `vite.config.ts` içindeki geçici shim eklentisini kaldırmak.
 
 ## Orta Vadeli
 

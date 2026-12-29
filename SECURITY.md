@@ -38,7 +38,7 @@ Please provide the following information in your advisory:
 - **Referrer Policy:** `index.html` sets `<meta name="referrer" content="strict-origin-when-cross-origin" />`.
 - **Recommended Content Security Policy (CSP) for Custom Reverse Proxies / CDNs:**
   - `default-src 'self'`
-  - `script-src 'self' https://plausible.io`
+  - `script-src 'self' https://plausible.io https://data.ibb.gov.tr` (the portal is queried over JSONP)
   - `style-src 'self' 'unsafe-inline'`
   - `img-src 'self' data: blob: https://*.tile.openstreetmap.org https://*.basemaps.cartocdn.com https://tiles.openfreemap.org`
   - `connect-src 'self' https://data.ibb.gov.tr https://tiles.openfreemap.org https://plausible.io`

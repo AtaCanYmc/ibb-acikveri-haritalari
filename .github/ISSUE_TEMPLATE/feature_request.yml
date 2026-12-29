@@ -35,5 +35,5 @@ body:
       options:
         - label: I searched existing issues and PRs before submitting this request.
           required: true
-        - label: The requested dataset is available on the Izmir Open Data Portal or official sources.
+        - label: The requested dataset is available on the İstanbul Open Data Portal or official sources.
           required: false

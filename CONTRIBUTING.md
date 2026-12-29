@@ -14,7 +14,7 @@ All contributors and maintainers are expected to maintain professional, respectf
 
 ### Prerequisites
 
-- Node.js 22.x
+- Node.js 22.12 or later
 - npm 10+ or compatible package manager
 - Optional: a [CARTO Basemaps](https://carto.com/basemaps/) API key (`VITE_CARTO_API_KEY`). Without a key the app uses free OpenStreetMap tiles.
 
@@ -35,7 +35,7 @@ cp .env.example .env
 npm run dev
 ```
 
-The application will be available at `http://localhost:5173`.
+The application will be available at `http://localhost:5173/ibb-acikveri-haritalari/`.
 
 ---
 
@@ -111,7 +111,7 @@ Every layer is one entry in [`src/features/maps/config/mapRegistry.ts`](src/feat
 2. **Add a loader** in [`services/mapDataLoaders.ts`](src/features/maps/services/mapDataLoaders.ts). Call `loadDatastoreLayer` (which queries `istanbul-open-data-js` and passes the payload through `adaptDatastorePayload` in [`services/mapDataAdapter.ts`](src/features/maps/services/mapDataAdapter.ts) inside `executeWithResilience`). If the payload needs custom validation, add a Zod schema in [`services/mapDataSchemas.ts`](src/features/maps/services/mapDataSchemas.ts).
 3. **Register the layer** in `mapRegistry.ts` with a unique kebab-case `id` (it becomes `?map=<id>`), a Turkish `title`, an existing `category`, copy for the search placeholder and empty state, and `sourceLabel` / `sourceUrl` pointing at the dataset page.
 4. **Pick a marker glyph.** If the loader emits a new `MapPoint.type`, add a glyph for it in [`src/components/map/markerGlyphs.ts`](src/components/map/markerGlyphs.ts). A new category also needs an entry in [`utils/categoryMeta.ts`](src/features/maps/utils/categoryMeta.ts).
-5. **Test it.** Add adapter tests with a representative payload, including invalid and `(0, 0)` coordinates.
+5. **Test it.** Add adapter tests with a representative payload, including invalid and `(0, 0)` coordinates. Then open the layer in the app and check that points appear: a dataset with an unsupported coordinate column loads without an error and shows nothing. The supported columns are listed in [`docs/DATASETS.md`](docs/DATASETS.md#coordinate-columns).
 6. **Update the docs.** Add the layer to [`docs/DATASETS.md`](docs/DATASETS.md) and the category table in both READMEs, and to `public/llms.txt` if it is a headline dataset.
 
 ---
