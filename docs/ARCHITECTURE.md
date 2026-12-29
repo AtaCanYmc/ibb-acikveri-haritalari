@@ -1,6 +1,6 @@
 # Architecture
 
-İzmir Açık Veri Haritaları is a static, client-only React application. There is no backend of its own: the browser calls the İzmir Metropolitan Municipality open data APIs through the [`izmir-open-data-js`](https://www.npmjs.com/package/izmir-open-data-js) SDK, validates and normalises the response, caches it locally, and renders it on a Leaflet or MapLibre GL map. The production build is deployed to GitHub Pages.
+İstanbul Açık Veri Haritaları is a static, client-only React application. There is no backend of its own: the browser queries the İstanbul Metropolitan Municipality CKAN v3 Datastore (`data.ibb.gov.tr`) through the [`istanbul-open-data-js`](https://www.npmjs.com/package/istanbul-open-data-js) SDK (using browser-safe JSONP), validates and normalises the response, caches it locally, and renders it on a Leaflet or MapLibre GL map. The production build is deployed to GitHub Pages.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/system-architecture-dark.svg" />
@@ -14,7 +14,7 @@ The `src/features/maps/` feature is split into three layers. The `data/` and `do
 
 | Layer | Barrel | Responsibilities | Main modules |
 | --- | --- | --- | --- |
-| Data | `data/index.ts` | SDK access, runtime validation, GeoJSON adaptation, dataset loaders, CKAN search, live transit, data health, local cache | `services/izmirOpenDataClient.ts`, `services/mapDataSchemas.ts`, `services/mapDataAdapter.ts`, `services/mapDataLoaders.ts`, `services/ckanDiscovery.ts`, `services/realtimeTransit.ts`, `services/dataHealth.ts`, `utils/offlineCache.ts` |
+| Data | `data/index.ts` | SDK access, runtime validation, GeoJSON adaptation, dataset loaders, CKAN search, nearby mobility lookup, data health, local cache | `services/istanbulOpenDataClient.ts`, `services/mapDataSchemas.ts`, `services/mapDataAdapter.ts`, `services/mapDataLoaders.ts`, `services/ckanDiscovery.ts`, `services/realtimeTransit.ts`, `services/dataHealth.ts`, `utils/offlineCache.ts` |
 | Domain | `domain/index.ts` | Pure logic with no React or map dependency | `utils/filterUtils.ts`, `utils/geospatial.ts`, `domain/districtComparison.ts`, `domain/routePlanner.ts` |
 | Presentation | `components/`, `pages/`, `hooks/` | Page state, URL sync, map engines and UI | `pages/OpenDataMapPage.tsx`, `hooks/useOpenDataMapPage.ts`, `components/OpenDataMap.tsx`, `components/VectorMapView.tsx`, `components/sidebar/*` |
 
@@ -24,7 +24,7 @@ Shared, feature-independent UI lives in `src/components/ui/` (design system prim
 
 ```mermaid
 flowchart LR
-    API["İzmir Open Data APIs<br/>openapi.izmir.bel.tr"] --> SDK["izmir-open-data-js<br/>timeout 12 s, 2 retries"]
+    API["İBB Open Data Portal<br/>data.ibb.gov.tr (CKAN v3)"] --> SDK["istanbul-open-data-js<br/>JSONP, timeout 15 s, 2 retries"]
     SDK --> Loader["mapDataLoaders<br/>one loader per layer"]
     Loader --> Adapter["mapDataAdapter<br/>Zod, toGeoJSON, coordinate cleanup, dedupe"]
     Adapter --> Points["MapPoint[]"]
@@ -85,7 +85,7 @@ Switching to another map drops the camera parameters, because a camera belongs t
 
 - `vite.config.ts` counts the layers in `mapRegistry.ts` at build time and injects the number into `index.html` and the PWA manifest, so SEO copy never drifts from the registry.
 - `.github/workflows/quality.yml` runs lint, type check, `npm audit`, Vitest with coverage, the production build, Playwright E2E and Lighthouse on every push and pull request.
-- `.github/workflows/deploy.yml` builds `main` and publishes `dist/` to GitHub Pages; `public/CNAME` maps it to `izmirharitalari.atacanymc.com.tr`.
+- `.github/workflows/deploy.yml` builds `main` and publishes `dist/` to GitHub Pages; `public/CNAME` maps it to `istanbulharitalari.atacanymc.com.tr`.
 - `.github/workflows/release-please.yml` turns Conventional Commits into version bumps, `CHANGELOG.md` entries and GitHub releases.
 
 ## Directory map
@@ -98,7 +98,7 @@ src/
 │   ├── map/                    # Marker icons and per-type glyphs
 │   └── ...                     # SEO metadata, PWA prompt, network status, developer docs, footer
 ├── features/maps/
-│   ├── config/mapRegistry.ts   # The 42 layer definitions
+│   ├── config/mapRegistry.ts   # The 23 layer definitions
 │   ├── data/  domain/          # Layer barrels (see above)
 │   ├── services/               # SDK client, schemas, adapter, loaders, CKAN, transit, data health
 │   ├── engines/                # MapEngine contract, Leaflet and MapLibre implementations
