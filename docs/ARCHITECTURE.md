@@ -85,7 +85,7 @@ Switching to another map drops the camera parameters, because a camera belongs t
 
 - `vite.config.ts` counts the layers in `mapRegistry.ts` at build time and injects the number into `index.html` and the PWA manifest, so SEO copy never drifts from the registry.
 - `.github/workflows/quality.yml` runs lint, type check, `npm audit`, Vitest with coverage, the production build, Playwright E2E and Lighthouse on every push and pull request.
-- `.github/workflows/deploy.yml` builds `main` and publishes `dist/` to GitHub Pages; `public/CNAME` maps it to `istanbulharitalari.atacanymc.com.tr`.
+- `.github/workflows/deploy.yml` builds `main` and publishes `dist/` to GitHub Pages at `https://atacanymc.com.tr/ibb-acikveri-haritalari/`.
 - `.github/workflows/release-please.yml` turns Conventional Commits into version bumps, `CHANGELOG.md` entries and GitHub releases.
 
 ## Directory map

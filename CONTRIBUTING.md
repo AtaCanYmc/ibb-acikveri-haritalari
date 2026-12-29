@@ -1,6 +1,6 @@
 # Contributing Guidelines
 
-Thank you for contributing to İzmir Açık Veri Haritaları (İzmir Open Data Maps). This guide covers setup, conventions, and the checks every change must pass. For how the code is organised, read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) first.
+Thank you for contributing to İstanbul Açık Veri Haritaları (İstanbul Open Data Maps). This guide covers setup, conventions, and the checks every change must pass. For how the code is organised, read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) first.
 
 ---
 
@@ -22,8 +22,8 @@ All contributors and maintainers are expected to maintain professional, respectf
 
 ```bash
 # 1. Clone repository
-git clone https://github.com/AtaCanYmc/izbb-acikveri-haritalari.git
-cd izbb-acikveri-haritalari
+git clone https://github.com/AtaCanYmc/ibb-acikveri-haritalari.git
+cd ibb-acikveri-haritalari
 
 # 2. Install dependencies
 npm install
@@ -107,8 +107,8 @@ CI ([`quality.yml`](.github/workflows/quality.yml)) runs lint and type check, `n
 
 Every layer is one entry in [`src/features/maps/config/mapRegistry.ts`](src/features/maps/config/mapRegistry.ts). Counts in the UI, SEO tags, `index.html` and the PWA manifest are derived from it, so do not hard-code the number of maps anywhere.
 
-1. **Check the source.** Confirm the dataset is published on the [İzmir Open Data Portal](https://acikveri.bizizmir.com) under an open licence and has usable coordinates.
-2. **Add a loader** in [`services/mapDataLoaders.ts`](src/features/maps/services/mapDataLoaders.ts). Call the `izmir-open-data-js` client and pass the payload through an adapter in [`services/mapDataAdapter.ts`](src/features/maps/services/mapDataAdapter.ts). Wrap the call in `executeWithResilience` (the `loadWrappedPoints` helper does this for the common CBS payload shape). If the payload has a new shape, add a Zod schema in [`services/mapDataSchemas.ts`](src/features/maps/services/mapDataSchemas.ts).
+1. **Check the source.** Confirm the dataset is published on the [İstanbul Open Data Portal](https://data.ibb.gov.tr) with an active CKAN Datastore resource and usable coordinates.
+2. **Add a loader** in [`services/mapDataLoaders.ts`](src/features/maps/services/mapDataLoaders.ts). Call `loadDatastoreLayer` (which queries `istanbul-open-data-js` and passes the payload through `adaptDatastorePayload` in [`services/mapDataAdapter.ts`](src/features/maps/services/mapDataAdapter.ts) inside `executeWithResilience`). If the payload needs custom validation, add a Zod schema in [`services/mapDataSchemas.ts`](src/features/maps/services/mapDataSchemas.ts).
 3. **Register the layer** in `mapRegistry.ts` with a unique kebab-case `id` (it becomes `?map=<id>`), a Turkish `title`, an existing `category`, copy for the search placeholder and empty state, and `sourceLabel` / `sourceUrl` pointing at the dataset page.
 4. **Pick a marker glyph.** If the loader emits a new `MapPoint.type`, add a glyph for it in [`src/components/map/markerGlyphs.ts`](src/components/map/markerGlyphs.ts). A new category also needs an entry in [`utils/categoryMeta.ts`](src/features/maps/utils/categoryMeta.ts).
 5. **Test it.** Add adapter tests with a representative payload, including invalid and `(0, 0)` coordinates.

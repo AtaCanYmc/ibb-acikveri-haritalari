@@ -18,7 +18,7 @@ If you discover a security vulnerability in this project, please do not disclose
 ### Reporting Procedure
 
 1. Submit a private vulnerability advisory through GitHub:
-   [Report a Vulnerability](https://github.com/AtaCanYmc/izbb-acikveri-haritalari/security/advisories/new)
+   [Report a Vulnerability](https://github.com/AtaCanYmc/ibb-acikveri-haritalari/security/advisories/new)
 2. If GitHub Security Advisories is unavailable, contact the project maintainer directly via GitHub profile: [@AtaCanYmc](https://github.com/AtaCanYmc).
 
 ### Required Details
@@ -41,7 +41,7 @@ Please provide the following information in your advisory:
   - `script-src 'self' https://plausible.io`
   - `style-src 'self' 'unsafe-inline'`
   - `img-src 'self' data: blob: https://*.tile.openstreetmap.org https://*.basemaps.cartocdn.com https://tiles.openfreemap.org`
-  - `connect-src 'self' https://openapi.izmir.bel.tr https://acikveri.bizizmir.com https://tiles.openfreemap.org https://plausible.io`
+  - `connect-src 'self' https://data.ibb.gov.tr https://tiles.openfreemap.org https://plausible.io`
   - `worker-src 'self' blob:`
   - `object-src 'none'; base-uri 'self'; frame-ancestors 'none'`
 

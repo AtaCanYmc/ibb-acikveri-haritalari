@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg viewBox="0 0 1040 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="system-architecture-title system-architecture-desc" id="system-architecture-root">
-        <title id="system-architecture-title">İzmir Açık Veri Haritaları Sistem Mimarisi</title>
-        <desc id="system-architecture-desc">İzmir Büyükşehir Belediyesi açık veri kaynaklarının Veri Katmanı, İş Katmanı ve Sunum Katmanı üzerinden etkileşimli harita ve analiz araçlarına akışını gösterir.</desc>
+        <title id="system-architecture-title">İstanbul Açık Veri Haritaları Sistem Mimarisi</title>
+        <desc id="system-architecture-desc">İstanbul Büyükşehir Belediyesi açık veri kaynaklarının Veri Katmanı, İş Katmanı ve Sunum Katmanı üzerinden etkileşimli harita ve analiz araçlarına akışını gösterir.</desc>
         <defs>
       <style>#system-architecture-root { --color-paper:       #f8fafc;
       --color-paper-2:     #f1f5f9;
@@ -85,15 +85,15 @@
         <rect x="44" y="72" width="264" height="68" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.2" stroke-dasharray="4,3"/>
         <rect x="56" y="82" width="60" height="14" rx="2" fill="#f1f5f9"/>
         <text x="86" y="92" fill="#475569" font-size="7.5" font-family="'Geist Mono', ui-monospace, monospace" font-weight="500" text-anchor="middle" letter-spacing="0.12em">EXTERNAL</text>
-        <text x="56" y="114" fill="#0f172a" font-size="12" font-family="'Geist', system-ui, sans-serif" font-weight="600">İzmir Açık Veri API</text>
-        <text x="56" y="129" fill="#475569" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">REST · CKAN · ESHOT · BİSİM</text>
+        <text x="56" y="114" fill="#0f172a" font-size="12" font-family="'Geist', system-ui, sans-serif" font-weight="600">İBB Açık Veri Portalı</text>
+        <text x="56" y="129" fill="#475569" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">CKAN v3 · Datastore · JSONP</text>
 
         <!-- Node 2: Focal — SDK v2.4 & Map Adapter -->
         <rect x="44" y="176" width="264" height="68" rx="6" fill="#f8fafc"/>
         <rect x="44" y="176" width="264" height="68" rx="6" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.6"/>
         <rect x="56" y="186" width="88" height="14" rx="2" fill="#f8fafc"/>
         <text x="100" y="196" fill="#0369a1" font-size="7.5" font-family="'Geist Mono', ui-monospace, monospace" font-weight="600" text-anchor="middle" letter-spacing="0.12em">SDK &amp; ADAPTER</text>
-        <text x="56" y="218" fill="#0f172a" font-size="12" font-family="'Geist', system-ui, sans-serif" font-weight="600">izmir-open-data-js v2.4</text>
+        <text x="56" y="218" fill="#0f172a" font-size="12" font-family="'Geist', system-ui, sans-serif" font-weight="600">istanbul-open-data-js</text>
         <text x="56" y="233" fill="#0369a1" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">Zod · toGeoJSON · Retry/Timeout</text>
 
         <!-- Node 3: Offline Cache & Emergency Pack -->
@@ -142,7 +142,7 @@
         <rect x="724" y="290" width="96" height="14" rx="2" fill="#f1f5f9"/>
         <text x="772" y="300" fill="#475569" font-size="7.5" font-family="'Geist Mono', ui-monospace, monospace" font-weight="500" text-anchor="middle" letter-spacing="0.12em">HUB &amp; EXPORT</text>
         <text x="724" y="322" fill="#0f172a" font-size="12" font-family="'Geist', system-ui, sans-serif" font-weight="600">Platform Merkezi &amp; Çıktı</text>
-        <text x="724" y="337" fill="#475569" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">Analiz · ESHOT/BİSİM · PNG/GeoJSON</text>
+        <text x="724" y="337" fill="#475569" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">Analiz · İSPARK · PNG/GeoJSON</text>
 
         <!-- Bottom Legend Strip -->
         <line x1="24" y1="384" x2="1016" y2="384" stroke="#cbd5e1" stroke-width="1"/>

@@ -188,7 +188,7 @@ Varsayılan olarak anahtarsız **OpenStreetMap** karoları kullanılır. Vektör
 | İş akışı | Ne yapar |
 | --- | --- |
 | [`quality.yml`](.github/workflows/quality.yml) | Her push ve PR'da ESLint, tip kontrolü, `npm audit`, Vitest kapsamı, üretim derlemesi, Playwright E2E ve Lighthouse |
-| [`deploy.yml`](.github/workflows/deploy.yml) | `main` dalını derleyip GitHub Pages'e yayınlar (`istanbulharitalari.atacanymc.com.tr`) |
+| [`deploy.yml`](.github/workflows/deploy.yml) | `main` dalını derleyip GitHub Pages'e yayınlar (`atacanymc.com.tr/ibb-acikveri-haritalari/`) |
 | [`release-please.yml`](.github/workflows/release-please.yml) | Conventional Commits'ten sürüm, `CHANGELOG.md` ve GitHub Release üretir |
 | [`owner-auto-merge.yml`](.github/workflows/owner-auto-merge.yml) | Depo sahibinin taslak olmayan PR'ları için otomatik birleştirmeyi (squash) açar; kontroller geçince birleşir |
 | [`dependabot-auto-merge.yml`](.github/workflows/dependabot-auto-merge.yml) | Dependabot'un minor ve patch güncellemelerini onaylar ve otomatik birleştirmeye alır |
