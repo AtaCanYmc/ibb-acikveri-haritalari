@@ -475,7 +475,7 @@ export const OpenDataMapPage = ({
                     title={`İstanbul Açık Veri Haritaları | ${TOTAL_MAP_COUNT} İBB Şehir Haritası`}
                     description={`İstanbul Büyükşehir Belediyesi açık verileriyle İSPARK otoparkları, İBB WiFi, itfaiye istasyonları ve ${TOTAL_MAP_COUNT} şehir haritasını interaktif keşfedin.`}
                     keywords="istanbul açık veri, istanbul harita atlası, ispark otopark, ibb wifi, itfaiye istasyonları, semt pazarları, belediye verileri"
-                    url="https://istanbulharitalari.atacanymc.com.tr/"
+                    url="https://atacanymc.com.tr/ibb-acikveri-haritalari/"
                 />
                 <AppToaster />
                 <HomePage
@@ -505,7 +505,7 @@ export const OpenDataMapPage = ({
                 title={`${mapDef.title} | İstanbul Açık Veri Harita Atlası`}
                 description={mapDef.description || `${mapDef.title} - İstanbul Büyükşehir Belediyesi açık veri harita katmanı.`}
                 keywords={`istanbul açık veri, ${mapDef.title.toLocaleLowerCase('tr-TR')}, ${mapDef.category.toLocaleLowerCase('tr-TR')}, istanbul harita`}
-                url={`https://istanbulharitalari.atacanymc.com.tr/?map=${mapDef.id}`}
+                url={`https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=${mapDef.id}`}
                 category={mapDef.category}
                 mapId={mapDef.id}
             />

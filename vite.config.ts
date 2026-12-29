@@ -78,8 +78,8 @@ export default defineConfig({
                 theme_color: '#0284c7',
                 background_color: '#0284c7',
                 display: 'standalone',
-                scope: '/',
-                start_url: '/',
+                scope: '/ibb-acikveri-haritalari/',
+                start_url: '/ibb-acikveri-haritalari/',
                 icons: [
                     {
                         src: 'favicon/web-app-manifest-192x192.png',
@@ -106,5 +106,5 @@ export default defineConfig({
             }
         })
     ],
-    base: '/'
+    base: '/ibb-acikveri-haritalari/'
 })

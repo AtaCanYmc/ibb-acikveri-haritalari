@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://istanbulharitalari.atacanymc.com.tr/">
+<a href="https://atacanymc.com.tr/ibb-acikveri-haritalari/">
   <img src="docs/images/logo.svg" alt="İstanbul Açık Veri Haritaları logosu" width="96" height="96" />
 </a>
 
@@ -9,7 +9,7 @@
 **İstanbul Büyükşehir Belediyesi'nin açık verilerini 23 etkileşimli harita katmanında keşfedin.**<br />
 İSPARK otoparkları, İBB WiFi noktaları, itfaiye istasyonları, Halk Ekmek büfeleri, sağlık kurumları, semt pazarları, kültür varlıkları ve daha fazlası tek bir hızlı, erişilebilir ve çevrimdışı çalışabilen web uygulamasında.
 
-[**Canlı uygulama**](https://istanbulharitalari.atacanymc.com.tr/) ·
+[**Canlı uygulama**](https://atacanymc.com.tr/ibb-acikveri-haritalari/) ·
 [Veri kataloğu](docs/DATASETS.md) ·
 [Mimari](docs/ARCHITECTURE.md) ·
 [English](README.en.md)
@@ -66,7 +66,7 @@ Uygulama **23 katmanı 9 kategoride** sunar. Katman kimlikleri ve `data.ibb.gov.
 | Kültür | 1 | İBB Şehir Tiyatroları sahneleri |
 | Tarih | 1 | İstanbul Kültür Varlıkları Envanteri |
 
-Her katman doğrudan açılabilir: `https://istanbulharitalari.atacanymc.com.tr/?map=<id>` (örnek: `?map=ispark-otoparklar`, `?map=ibb-wifi`, `?map=itfaiye-istasyonlari`).
+Her katman doğrudan açılabilir: `https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=<id>` (örnek: `?map=ispark-otoparklar`, `?map=ibb-wifi`, `?map=itfaiye-istasyonlari`).
 
 ## Özellikler
 

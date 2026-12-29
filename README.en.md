@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://istanbulharitalari.atacanymc.com.tr/">
+<a href="https://atacanymc.com.tr/ibb-acikveri-haritalari/">
   <img src="docs/images/logo.svg" alt="İstanbul Open Data Maps logo" width="96" height="96" />
 </a>
 
@@ -9,7 +9,7 @@
 **Explore İstanbul Metropolitan Municipality open data on 23 interactive map layers.**<br />
 İSPARK car parks, İBB Wi-Fi points, fire stations, Halk Ekmek kiosks, health facilities, street markets, cultural heritage and more in one fast, accessible, offline-capable web app.
 
-[**Live app**](https://istanbulharitalari.atacanymc.com.tr/) ·
+[**Live app**](https://atacanymc.com.tr/ibb-acikveri-haritalari/) ·
 [Dataset catalogue](docs/DATASETS.md) ·
 [Architecture](docs/ARCHITECTURE.md) ·
 [Türkçe](README.md)
@@ -52,7 +52,7 @@
 | Culture (Kültür) | 1 | İBB City Theatre venues |
 | History (Tarih) | 1 | İstanbul Cultural Heritage Inventory |
 
-Every layer has a direct link: `https://istanbulharitalari.atacanymc.com.tr/?map=<id>`. Full list with ids and sources: [docs/DATASETS.md](docs/DATASETS.md).
+Every layer has a direct link: `https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=<id>`. Full list with ids and sources: [docs/DATASETS.md](docs/DATASETS.md).
 
 ## Features
 

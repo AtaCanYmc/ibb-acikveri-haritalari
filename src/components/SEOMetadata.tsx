@@ -11,7 +11,7 @@ interface SEOMetadataProps {
     mapId?: string;
 }
 
-const DEFAULT_ORIGIN = 'https://istanbulharitalari.atacanymc.com.tr';
+const DEFAULT_ORIGIN = 'https://atacanymc.com.tr/ibb-acikveri-haritalari';
 const DEFAULT_IMAGE = `${DEFAULT_ORIGIN}/logo.svg`;
 
 export const SEOMetadata = ({
