@@ -1,15 +1,15 @@
 /* TEAM */
 Developer: Ata Can Yaymacı
 Contact: hi@atacanyaymaci.com
-Site: https://izmirharitalari.atacanymc.com.tr
-Repo: https://github.com/AtaCanYmc/izbb-acikveri-haritalari
+Site: https://atacanymc.com.tr/ibb-acikveri-haritalari/
+Repo: https://github.com/AtaCanYmc/ibb-acikveri-haritalari
 
 /* THANKS */
-Data Provider: İzmir Büyükşehir Belediyesi Açık Veri Portalı (acikveri.bizizmir.com)
-Map Tiles: OpenStreetMap contributors, CARTO
+Data Provider: İstanbul Büyükşehir Belediyesi Açık Veri Portalı (data.ibb.gov.tr)
+Map Tiles: OpenStreetMap contributors, CARTO, OpenFreeMap
 
 /* SITE */
-Last update: 2026/11/18
+Last update: 2026/12/29
 Language: Turkish
-Standards: HTML5, CSS3, Schema.org JSON-LD, PWA, WCAG 2.1 AAA
-Tools: React 18, TypeScript, Vite, Tailwind CSS, Leaflet, Vitest
+Standards: HTML5, CSS3, Schema.org JSON-LD, PWA, WCAG 2.1 AA
+Tools: React 19, TypeScript, Vite, Tailwind CSS, Leaflet, MapLibre GL, Vitest

@@ -1,183 +1,32 @@
-# İzmir Açık Veri Haritaları - Tam Veri Kataloğu
+# İstanbul Açık Veri Harita Atlası — Tam Katalog
 
-> 42 Belediye açık veri katmanının tam listesi, açıklamaları ve açık veri portalı kaynakları.
+- URL: https://atacanymc.com.tr/ibb-acikveri-haritalari/
+- Repo: https://github.com/AtaCanYmc/ibb-acikveri-haritalari
+- SDK: https://github.com/AtaCanYmc/istanbul-open-data-js
+- Portal: https://data.ibb.gov.tr
 
-## Nöbetçi Eczaneler (Sağlık)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=nobetci-eczaneler
-- Açıklama: İzmir genelindeki güncel nöbetçi eczaneleri harita ve liste görünümüyle keşfedin.
-- Kaynak Veri Seti: https://acikveri.bizizmir.com/dataset/nobetci-eczaneler-ve-eczane-listesi
+## Katmanlar (23)
 
-## Tüm Eczaneler (Sağlık)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=eczaneler
-- Açıklama: İzmir genelindeki tüm eczaneleri harita üzerinde görüntüleyin ve iletişim bilgilerini alın.
-- Kaynak Veri Seti: https://acikveri.bizizmir.com/dataset/eczaneler-listesi
-
-## Otoparklar (Ulaşım)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=otoparklar
-- Açıklama: Otopark konumlarını ve doluluk bilgisini canlı olarak harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://acikveri.bizizmir.com/dataset/otopark-doluluk-ve-lokasyon-bilgileri
-
-## WiZmirNET Noktaları (Dijital Hizmetler)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=wizmirnet
-- Açıklama: Ücretsiz kablosuz internet noktalarını harita üzerinde görün ve yol tarifi alın.
-- Kaynak Veri Seti: https://acikveri.bizizmir.com/dataset/kablosuz-internet-baglanti-noktalari
-
-## Afet Toplanma Alanları (Afet)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=afet-toplanma-alanlari
-- Açıklama: Afet ve acil durum toplanma alanlarını ilçe ve mahalle bazında harita üzerinde görün.
-- Kaynak Veri Seti: https://acikveri.bizizmir.com/dataset/afet-ve-acil-durum-toplanma-alanlari
-
-## Semt Pazarları (Yaşam)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=semt-pazarlari
-- Açıklama: İzmir’deki semt pazarlarının konumlarını ve mahalle bazlı dağılımını keşfedin.
-- Kaynak Veri Seti: https://acikveri.bizizmir.com/dataset/semt-pazar-yerleri
-
-## İzBB Hizmet Noktaları (Belediye)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=izbb-hizmet-noktalari
-- Açıklama: Belediyeye bağlı hizmet noktalarını tek ekranda görün ve yol tarifi alın.
-- Kaynak Veri Seti: https://acikveri.bizizmir.com/dataset/izbb-hizmet-noktalari
-
-## Hastaneler (Sağlık)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=hastaneler
-- Açıklama: İzmir’deki hastanelerin konumlarını hızlıca görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/hastaneler
-
-## Aile Sağlığı Merkezleri (Sağlık)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=aile-sagligi-merkezleri
-- Açıklama: Aile sağlığı merkezlerinin konumlarını ilçe ve mahalle bazında inceleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/ailesagligimerkezleri
-
-## Veterinerlikler (Sağlık)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=veterinerlikler
-- Açıklama: Veteriner kliniklerini ve mahalle bazlı dağılımını haritada görün.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/veterinerlikler
-
-## Üniversiteler (Eğitim)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=universiteler
-- Açıklama: İzmir’deki üniversiteleri ve kampüs lokasyonlarını görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/universiteler
-
-## Liseler (Eğitim)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=liseler
-- Açıklama: İzmir genelindeki lise konumlarını harita ve liste olarak görün.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/liseler
-
-## Anaokulları (Eğitim)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=anaokullari
-- Açıklama: Anaokulu konumlarını ilçe ve mahalle bazında keşfedin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/anaokullari
-
-## Taksi Duraklari (Ulaşım)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=taksi-duraklar
-- Açıklama: İzmir genelindeki taksi durakların konumlarını harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/taksi-duraklar
-
-## Tren Garları (Ulaşım)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=tren-garlari
-- Açıklama: İzmir genelindeki tren garlarını harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/tren-garlari
-
-## Vapur İskeleleri (Ulaşım)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=vapur-iskeleleri
-- Açıklama: İzmir genelindeki vapur iskeleleri konumlarını harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/vapur-iskeleleri
-
-## Muhtarlıklar (Yönetim)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=muhtarliklar
-- Açıklama: İzmir genelindeki muhtarlık konumlarını harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/muhtarliklar
-
-## Plajlar (Rekreasyon)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=plajlar
-- Açıklama: İzmir genelindeki plajları harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/plajlar
-
-## Hamamlar (Rekreasyon)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=hamamlar
-- Açıklama: İzmir genelindeki hamamları harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/hamamlar
-
-## Kaplıcalar (Rekreasyon)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=kaplicalar
-- Açıklama: İzmir genelindeki kaplıca alanlarını harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/kaplicalar
-
-## Fuar Alanları (Rekreasyon)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=fuar-alanlari
-- Açıklama: İzmir genelindeki fuar alanlarını harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/fuar-alanlari
-
-## Kütüphaneler (Kültür)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=kutuphaneler
-- Açıklama: İzmir genelindeki kütüphaneleri harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/kutuphaneler
-
-## Kültür Merkezleri (Kültür)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=kultur-merkezleri
-- Açıklama: İzmir genelindeki kultur merkezlerini harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/kultur-merkezleri
-
-## Opera ve Bale (Kültür)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=opera-bale
-- Açıklama: Izmir\
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/opera-bale
-
-## Galeriler ve Salonlar (Kültür)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=galeriler-salonlar
-- Açıklama: Izmir\
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/galeriler-salonlar
-
-## Senfoni Orkestrası (Kültür)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=senfoni-orkestrasi
-- Açıklama: Izmir\
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/senfoni-orkestrasi
-
-## Sinemalar (Kültür)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=sinemalar
-- Açıklama: İzmir genelindeki sinemaları harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/sinemalar
-
-## Tiyatrolar (Kültür)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=tiyatrolar
-- Açıklama: İzmir genelindeki tiyatroları harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/tiyatrolar
-
-## Müzeler (Kültür)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=muzeler
-- Açıklama: İzmir genelindeki müzeleri harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/muzeler
-
-## Antik Kentler (Tarih)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=antik-kentler
-- Açıklama: İzmir genelindeki antik kentleri harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/antik-kentler
-
-## Antik Yapılar (Tarih)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=antik-yapılar
-- Açıklama: Izmir\
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/antik-yapılar
-
-## Köşk ve Konaklar (Tarih)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=kosk-konaklar
-- Açıklama: Izmir\
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/kosk-konaklar
-
-## Kule, Anıt ve Heykeller (Tarih)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=kule-anıt-heykeller
-- Açıklama: Izmir\
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/kule-anıt-heykeller
-
-## Tarihi Çarşı ve Hanlar (Tarih)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=tarihi-carsi-hanlar
-- Açıklama: Izmir\
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/tarihi-carsi-hanlar
-
-## Tarihi Su Yapıları (Tarih)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=tarihi-su-yapilari
-- Açıklama: Izmir\
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/tarihi-su-yapilari
-
-## Tarihi Yapılar (Tarih)
-- Harita URL: https://izmirharitalari.atacanymc.com.tr/?map=tarihi-yapılar
-- Açıklama: İzmir genelindeki tarihi yapıları harita üzerinde görüntüleyin.
-- Kaynak Veri Seti: https://openapi.izmir.bel.tr/api/ibb/cbs/tarihi-yapılar
+1. `ispark-otoparklar` — İSPARK Otoparkları (Ulaşım) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=ispark-otoparklar
+2. `ibb-wifi` — İBB WiFi Noktaları (Dijital Hizmetler) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=ibb-wifi
+3. `itfaiye-istasyonlari` — İtfaiye İstasyonları (Afet) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=itfaiye-istasyonlari
+4. `halk-ekmek-bufeleri` — Halk Ekmek Büfeleri (Yaşam) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=halk-ekmek-bufeleri
+5. `istanbulkart-dolum` — İstanbulkart Dolum Merkezleri (Ulaşım) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=istanbulkart-dolum
+6. `akaryakit-istasyonlari` — Akaryakıt İstasyonları (Ulaşım) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=akaryakit-istasyonlari
+7. `hastaneler` — Hastaneler (Sağlık) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=hastaneler
+8. `aile-sagligi-merkezleri` — Aile Sağlığı Merkezleri (Sağlık) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=aile-sagligi-merkezleri
+9. `veterinerlikler` — Veteriner Klinikleri (Sağlık) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=veterinerlikler
+10. `dis-sagligi-merkezleri` — Ağız ve Diş Sağlığı Merkezleri (Sağlık) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=dis-sagligi-merkezleri
+11. `saglik-kurumlari` — Tüm Sağlık Kurumları (Sağlık) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=saglik-kurumlari
+12. `cankurtaran-noktalari` — Cankurtaran & Plaj Noktaları (Afet) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=cankurtaran-noktalari
+13. `semt-pazarlari` — Semt Pazarları (Balıkçılı) (Yaşam) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=semt-pazarlari
+14. `semt-pazarlari-diger` — Semt Pazarları (Balıkçısız) (Yaşam) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=semt-pazarlari-diger
+15. `ibb-hizmet-noktalari` — İBB Hizmet Lokasyonları (Belediye) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=ibb-hizmet-noktalari
+16. `cozum-merkezleri` — İBB Çözüm Merkezleri (Belediye) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=cozum-merkezleri
+17. `atik-tesisleri` — Atık Tesisleri (Belediye) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=atik-tesisleri
+18. `kati-atik-aktarma` — Katı Atık Aktarma İstasyonları (Belediye) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=kati-atik-aktarma
+19. `tech-istanbul` — Tech Istanbul Merkezleri (Dijital Hizmetler) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=tech-istanbul
+20. `ismek-merkezleri` — Enstitü İstanbul İSMEK (Eğitim) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=ismek-merkezleri
+21. `ogrenci-yurtlari` — İBB Öğrenci Yurtları (Eğitim) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=ogrenci-yurtlari
+22. `sehir-tiyatrolari` — İBB Şehir Tiyatroları (Kültür) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=sehir-tiyatrolari
+23. `kultur-varliklari` — Kültür Varlıkları Envanteri (Tarih) — https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=kultur-varliklari

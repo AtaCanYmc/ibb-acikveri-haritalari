@@ -1,35 +1,34 @@
-# İzmir Açık Veri Harita Atlası
+# İstanbul Açık Veri Harita Atlası
 
-> İzmir Büyükşehir Belediyesi Açık Veri Portalı (acikveri.bizizmir.com) API servisleri ile entegre çalışan, 42 farklı belediye katmanını sunan bağımsız, açık kaynak kentsel harita platformu.
+> İstanbul Büyükşehir Belediyesi Açık Veri Portalı (data.ibb.gov.tr) CKAN Datastore verileri ile entegre çalışan, 23 belediye harita katmanını sunan bağımsız, açık kaynak kentsel harita platformu.
 
 ## Temel Bilgiler
-- Web Sitesi: https://izmirharitalari.atacanymc.com.tr
-- Veri Sağlayıcı: T.C. İzmir Büyükşehir Belediyesi (İzBB)
-- Veri Lisansı: Creative Commons Attribution (CC BY 4.0)
-- Kaynak Kod: https://github.com/AtaCanYmc/izbb-acikveri-haritalari
+- Web Sitesi: https://atacanymc.com.tr/ibb-acikveri-haritalari/
+- Veri Sağlayıcı: T.C. İstanbul Büyükşehir Belediyesi (İBB) — https://data.ibb.gov.tr
+- SDK: istanbul-open-data-js (https://www.npmjs.com/package/istanbul-open-data-js)
+- Kaynak Kod: https://github.com/AtaCanYmc/ibb-acikveri-haritalari
 - Desteklenen Diller: Türkçe (tr-TR)
 - Desteklenen Cihazlar: Web, Mobil PWA, Tablet, Masaüstü
 
-## Acil ve Öncelikli Hizmetler
-- [Nöbetçi Eczaneler](https://izmirharitalari.atacanymc.com.tr/?map=nobetci-eczaneler): Güncel nöbetçi eczaneler, canlı telefon araması ve yol tarifi.
-- [Afet Toplanma Alanları](https://izmirharitalari.atacanymc.com.tr/?map=afet-toplanma-alanlari): 30 ilçe genelindeki resmi afet ve acil durum toplanma bölgeleri.
-- [Otoparklar](https://izmirharitalari.atacanymc.com.tr/?map=otoparklar): İzelman ve belediye otoparkları canlı doluluk oranları ve konumları.
-- [WiZmirNET](https://izmirharitalari.atacanymc.com.tr/?map=wizmirnet): İzmir genelindeki ücretsiz belediye Wi-Fi erişim noktaları.
+## Öne Çıkan Katmanlar
+- [İSPARK Otoparkları](https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=ispark-otoparklar): İstanbul genelindeki İSPARK otoparkları, kapasite ve çalışma saatleri.
+- [İBB WiFi Noktaları](https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=ibb-wifi): Ücretsiz İBB kablosuz internet erişim noktaları.
+- [İtfaiye İstasyonları](https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=itfaiye-istasyonlari): İBB itfaiye grup amirlikleri ve istasyonları.
+- [Hastaneler](https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=hastaneler): İstanbul genelindeki devlet, üniversite ve özel hastaneler.
+- [Halk Ekmek Büfeleri](https://atacanymc.com.tr/ibb-acikveri-haritalari/?map=halk-ekmek-bufeleri): İstanbul Halk Ekmek büfe konumları.
 
-## Kategori Dağılımı (42 Harita Katmanı, 11 Kategori)
-- Sağlık (5): Nöbetçi Eczaneler, Tüm Eczaneler, Hastaneler, Aile Sağlığı Merkezleri, Veterinerlikler
-- Ulaşım (6): Otoparklar, Taksi Durakları, Tren Garları, Vapur İskeleleri, BİSİM Bisiklet İstasyonları, Otobüs Terminalleri
-- Kültür (8): Kütüphaneler, Kültür Merkezleri, Opera ve Bale, Galeriler ve Salonlar, Senfoni Orkestrası, Sinemalar, Tiyatrolar, Müzeler
-- Tarih (7): Antik Kentler, Antik Yapılar, Köşk ve Konaklar, Kule, Anıt ve Heykeller, Tarihi Çarşı ve Hanlar, Tarihi Su Yapıları, Tarihi Yapılar
-- Rekreasyon (6): Plajlar, Hamamlar, Kaplıcalar, Fuar Alanları, Spor Salonları, Stadyumlar
-- Eğitim (3): Üniversiteler, Liseler, Anaokulları
-- Afet (2): Afet Toplanma Alanları, İtfaiye Grupları
-- Yaşam (2): Semt Pazarları, İzmir Meydanları
-- Belediye (1): İzBB Hizmet Noktaları
-- Yönetim (1): Muhtarlıklar
-- Dijital Hizmetler (1): WiZmirNET Noktaları
+## Kategori Dağılımı (23 Harita Katmanı, 9 Kategori)
+- Sağlık (5): Hastaneler, Aile Sağlığı Merkezleri, Veteriner Klinikleri, Ağız ve Diş Sağlığı Merkezleri, Tüm Sağlık Kurumları
+- Belediye (4): İBB Hizmet Lokasyonları, İBB Çözüm Merkezleri, Atık Tesisleri, Katı Atık Aktarma İstasyonları
+- Ulaşım (3): İSPARK Otoparkları, İstanbulkart Dolum Merkezleri, Akaryakıt İstasyonları
+- Yaşam (3): Halk Ekmek Büfeleri, Semt Pazarları (Balıkçılı), Semt Pazarları (Balıkçısız)
+- Afet (2): İtfaiye İstasyonları, Cankurtaran & Plaj Noktaları
+- Dijital Hizmetler (2): İBB WiFi Noktaları, Tech Istanbul Merkezleri
+- Eğitim (2): Enstitü İstanbul İSMEK, İBB Öğrenci Yurtları
+- Kültür (1): İBB Şehir Tiyatroları
+- Tarih (1): Kültür Varlıkları Envanteri
 
 ## Parametreler ve Entegrasyon
-- Harita seçimi URL parametresi: `?map=<map-id>` (Örn: `?map=nobetci-eczaneler`)
-- Kamera ve filtre parametreleri: `lat`, `lng`, `z`, `q`, `district`, `neighborhood`, `nearby`, `radius`, `heat` (Örn: `?map=otoparklar&lat=38.42370&lng=27.14280&z=14`)
-- Detaylı katalog: https://izmirharitalari.atacanymc.com.tr/llms-full.txt
+- Harita seçimi URL parametresi: `?map=<map-id>` (Örn: `?map=ispark-otoparklar`)
+- Kamera ve filtre parametreleri: `lat`, `lng`, `z`, `q`, `district`, `neighborhood`, `nearby`, `radius`, `heat` (Örn: `?map=ispark-otoparklar&lat=41.00820&lng=28.97840&z=13`)
+- Detaylı katalog: https://atacanymc.com.tr/ibb-acikveri-haritalari/llms-full.txt
