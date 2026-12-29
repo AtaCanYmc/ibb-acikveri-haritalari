@@ -1,0 +1,28 @@
+{
+  "default": true,
+  "MD013": false,
+  "MD033": {
+    "allowed_elements": [
+      "a",
+      "br",
+      "code",
+      "details",
+      "div",
+      "img",
+      "p",
+      "picture",
+      "source",
+      "span",
+      "strong",
+      "sub",
+      "summary",
+      "table",
+      "td",
+      "tr"
+    ]
+  },
+  "MD024": {
+    "siblings_only": true
+  },
+  "MD041": false
+}
